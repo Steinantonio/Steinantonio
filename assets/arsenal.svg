@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="224" viewBox="0 0 900 224" role="img" aria-label="Arsenal: backend: C# · .NET · microsserviços · APIs; frontend: TypeScript · React · Next.js; ia: MCP · RAG · Azure OpenAI · Python; cloud: Azure · AWS · Kubernetes · Redis; automação: PowerShell · CI/CD · IaC">
+<style>text{font-family:Consolas,'Courier New',monospace}text{font-size:17px}.l{opacity:0;animation:in .3s forwards}@keyframes in{to{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}</style>
+<rect x="1" y="1" width="898" height="222" rx="8" fill="#020a04" stroke="#00ff41" stroke-opacity="0.45"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f56"/><circle cx="44" cy="22" r="6" fill="#ffbd2e"/><circle cx="64" cy="22" r="6" fill="#27c93f"/>
+<text x="88" y="28" fill="#6fbf7f">antonio@fsociety:~$ ./arsenal.sh</text>
+<line x1="1" y1="44" x2="899" y2="44" stroke="#00ff41" stroke-opacity="0.25"/>
+<g class="l" style="animation-delay:0.30s"><text x="28" y="78" fill="#00ff41">[+] backend</text><text x="190" y="78" fill="#e6ffe9">C# · .NET · microsserviços · APIs</text></g>
+<g class="l" style="animation-delay:0.75s"><text x="28" y="108" fill="#00ff41">[+] frontend</text><text x="190" y="108" fill="#e6ffe9">TypeScript · React · Next.js</text></g>
+<g class="l" style="animation-delay:1.20s"><text x="28" y="138" fill="#00ff41">[+] ia</text><text x="190" y="138" fill="#e6ffe9">MCP · RAG · Azure OpenAI · Python</text></g>
+<g class="l" style="animation-delay:1.65s"><text x="28" y="168" fill="#00ff41">[+] cloud</text><text x="190" y="168" fill="#e6ffe9">Azure · AWS · Kubernetes · Redis</text></g>
+<g class="l" style="animation-delay:2.10s"><text x="28" y="198" fill="#00ff41">[+] automação</text><text x="190" y="198" fill="#e6ffe9">PowerShell · CI/CD · IaC</text></g>
+</svg>
