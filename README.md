@@ -8,6 +8,9 @@ Oi, eu sou o **Antonio**, de Porto Alegre 🇧🇷. Faz mais de 7 anos que const
 
 ## `> ls ./projetos`
 
+### 🎸 [AiAssistant-Challenge](https://github.com/Steinantonio/AiAssistant-Challenge)
+Conheça o **Mozart**, um assistente em Python que atende clientes de uma loja de música fictícia. Ele responde sobre instrumentos, pedidos e políticas, cita de onde tirou cada resposta e passa adiante o que não deve decidir sozinho. [Converse com ele na demo](https://emporio-assistente-demo.onrender.com/) (temporária, e a primeira carga leva cerca de um minuto).
+
 ### 🔁 [mcp-rag-showcase](https://github.com/Steinantonio/mcp-rag-showcase)
 O mesmo contrato de busca escrito duas vezes, em C# e em Python, como servidores MCP. Um teste compara os dois para garantir que as respostas batem. Sem chave de API e sem gastar um centavo. [Tem demo no ar](https://mcp-rag-showcase.onrender.com) (se estiver dormindo, espere cerca de um minuto).
 
